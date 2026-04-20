@@ -44,7 +44,7 @@ spec:
               protocol: TCP
           volumeMounts:
             - name: data
-              mountPath: /app/data
+              mountPath: /db
       volumes:
         - name: data
           persistentVolumeClaim:
